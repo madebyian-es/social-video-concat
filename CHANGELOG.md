@@ -1,0 +1,16 @@
+# Changelog
+
+## v1.0.0
+
+First release of Social Video for Concat.
+
+- Plan shots from a script, edit existing footage and review short vertical videos.
+- Choose branded reading or editorial kinetic captions from natural-language instructions, including mixed sections within a single cut.
+- Use editable text, glow, masks, flash cuts, displacement wipes and sound cues tied to picture.
+- Browse 15 motion styles with Spanish prompts and guidance for optional specialist skills.
+- Check local exports with an optional Python helper for dimensions, timing, audio presence, decoding and contact sheets.
+- Install from a ZIP or with the Skills CLI. Read the guide in [English](README.md) or [Spanish](README.es.md).
+
+### Compatibility
+
+The editing notes reference Concat 0.2.11. Both caption modes were checked on a synthetic speech sample in Concat 0.2.13 on macOS. Available operations vary by build and connector. Windows and Linux editing workflows have yet to be verified.
