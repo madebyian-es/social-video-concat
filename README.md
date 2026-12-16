@@ -8,9 +8,28 @@ Turn a script, raw footage or a rough cut into a short vertical video with an ed
 
 > “Keep the interview easy to read. Switch to kinetic captions when I list the mistakes. Leave the pauses in and cut to the product on the last beat.”
 
+## Videos by Made by Ian
+
+| Showreel · English | A contratiempo · Spanish |
+| :---: | :---: |
+| [<img src="assets/showreel.png" width="228" alt="Open the Social Video for Concat showreel">](assets/demos/showreel.mp4) | [<img src="assets/a-contratiempo.png" width="228" alt="Open A contratiempo">](assets/demos/a-contratiempo.mp4) |
+| [Open video · 34.5 s](assets/demos/showreel.mp4) | [Open video · 20.7 s](assets/demos/a-contratiempo.mp4) |
+
+## How the edit takes shape
+
+For a new video, the agent asks the unanswered questions in one message. Reply in a line or delegate creative choices. A focused revision uses the existing brief.
+
+1. Who is watching, and what should they remember or do?
+2. Where will the video run? Include duration, format, language and deliverables.
+3. What drives the pace — voice, product, music or graphics? Share references and caption or sound preferences.
+4. Which brand should it follow? Share a logo, colours, fonts, brand guide, website or approved example.
+5. What material is ready, and what may the agent source or create?
+
+The **router** selects available tools for each scene. An interview can stay in Concat. A motion poster might pair [GSAP](https://github.com/greensock/gsap-skills) with [HyperFrames](https://github.com/heygen-com/hyperframes). A walkthrough with a synchronised counter could use [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) and [Remotion](https://github.com/remotion-dev/skills). These skills are optional. [Explore examples, fallbacks and skill links](skills/social-video-concat/references/skill-routing.md)
+
 ## Install
 
-Choose one command. With Node.js and Git installed, run it from your project folder. Review the [skill instructions](SKILL.md) and the [optional helper](scripts/review_export.py) before enabling the skill.
+Choose one command. With Node.js and Git installed, run it from your project folder. Review the [skill instructions](skills/social-video-concat/SKILL.md) and the [optional helper](skills/social-video-concat/scripts/review_export.py) before enabling the skill.
 
 **Codex**
 
@@ -34,7 +53,7 @@ Add `--global` for a user-wide install. Back up any local customisations before 
 
 ### Install from ZIP
 
-Download [the v1.0.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.0.0/social-video-concat-v1.0.0.zip) or use **Code → Download ZIP**. Extract it and copy the folder containing `SKILL.md` into one location below. Name the folder `social-video-concat` and check for a single `social-video-concat/SKILL.md` level.
+Download [the v1.1.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.1.0/social-video-concat-v1.1.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
 
 | Agent | Project directory | User directory |
 | --- | --- | --- |
@@ -60,7 +79,7 @@ In Codex, invoke `$social-video-concat`. In Claude Code, start with `/social-vid
 
 ### Two caption modes
 
-**Branded reading** presents a complete thought in one or two steady lines. **Editorial kinetic** groups one to three words around the speaker’s delivery. Both follow the project’s typography and palette. Existing edits keep their mode unless you request a change. [Caption examples and checks](references/finish.md#caption-acceptance-checks)
+**Branded reading** presents a complete thought in one or two steady lines. **Editorial kinetic** groups one to three words around the speaker’s delivery. Both follow the project’s typography and palette. Existing edits keep their mode unless you request a change. [Caption examples and checks](skills/social-video-concat/references/finish.md#caption-acceptance-checks)
 
 ### Optional export check
 
@@ -74,12 +93,14 @@ The helper checks the file and samples frames. Review the finished cut with soun
 
 ## Inside the skill
 
-- [Editing and shot selection](references/editorial.md) · [Concat operations](references/concat.md) · [Sound, colour and delivery](references/finish.md)
-- [Masks and compositing](references/motion.md) · [Glow, transitions and sound effects](references/expressive-edits.md) · [Media sources](references/media-sources.md)
-- [15 motion styles with Spanish prompts](references/motion-styles.md) · [Optional specialist skills](references/skill-routing.md)
+- [Editing and shot selection](skills/social-video-concat/references/editorial.md) · [Concat operations](skills/social-video-concat/references/concat.md) · [Sound, colour and delivery](skills/social-video-concat/references/finish.md)
+- [Masks and compositing](skills/social-video-concat/references/motion.md) · [Glow, transitions and sound effects](skills/social-video-concat/references/expressive-edits.md) · [Media sources](skills/social-video-concat/references/media-sources.md)
+- [15 motion styles with Spanish prompts](skills/social-video-concat/references/motion-styles.md) · [Optional specialist skills](skills/social-video-concat/references/skill-routing.md)
 
 ## Compatibility and credits
 
 The editing notes include checks with Concat 0.2.11. Both caption modes were tested on macOS with Concat 0.2.13. Editor features depend on the installed build and connector. See [release notes](CHANGELOG.md) for the scope of testing.
 
 The motion guide adapts material from [Vincentwei1021’s gallery](https://github.com/Vincentwei1021/mg-styles-15). This independent project is available under the [MIT licence](LICENSE). Concat, external tools and linked media have their own licences.
+
+The banner, covers and videos showcase work by Made by Ian. The skill’s MIT licence covers the instructions and code. Check with the creator before reusing brand artwork or videos.

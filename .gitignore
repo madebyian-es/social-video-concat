@@ -15,6 +15,8 @@ node_modules/
 concat.lock
 concat.json
 *.mp4
+!/assets/demos/showreel.mp4
+!/assets/demos/a-contratiempo.mp4
 *.mov
 *.m4v
 *.wav

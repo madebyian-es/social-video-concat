@@ -1,0 +1,46 @@
+# Routing by scene and editorial task
+
+Use this guide for a Concat task that needs a distinct visual direction, specialist motion, or a deliverable outside the timeline. Straightforward cuts, captions, colour tweaks and exports can use the core Concat references directly.
+
+## Turn the brief into an edit
+
+Start with the [short creative brief](../SKILL.md#start-with-a-short-creative-brief). Pick an approach for each scene. A skill supplies guidance. A renderer or editor must also be available to execute it.
+
+| What leads the scene | Editorial decision | Software and fallback |
+| --- | --- | --- |
+| Interview or personal story | Open on the strongest spoken idea. Preserve pauses and build coverage around the voice. | Use [Concat](https://github.com/jub0t/Concat) for cuts, audio and editable captions. Follow the [caption selector](../SKILL.md#choose-a-caption-mode). |
+| Demonstration | Show the result, then the action that caused it. Start with real footage or a screen recording. | Use native crops, masks and callouts. For a capture-driven sequence with many timed steps, consider [Remotion](https://www.remotion.dev/) if available. |
+| Music-led montage | Mark a few musical accents, cut for movement between them and reserve a transition for a reveal. | Use Concat, the [cut guide](editorial.md) and [sound cues](expressive-edits.md). Use approved stock only for specific gaps. |
+| Graphic or animated poster | Derive hierarchy and movement from the brand. Separate editable copy from complex artwork. | Try native keyframes first. For layered HTML animation, [GSAP](https://gsap.com/) can choreograph motion and [HyperFrames](https://github.com/heygen-com/hyperframes) can render the insert. For frame-driven React graphics use Remotion. Simplify to timed layers when a renderer is unavailable. |
+
+Check the current project stack, available skills and working tools separately. Links below point to the source collections for optional skills. Do not fetch code, install dependencies, configure a connector or upload project material just because a link is present. Use the user's approved resources and available local tools. If a specialist is missing, choose a working fallback and disclose any visible limitation. For external renders, test one shot at the correct size and frame rate, verify the join and retain the editable source with the project.
+
+## Decide what the scene needs
+
+1. Start with the requested change, the actual footage or timeline, and the role of the scene in the edit. Identify the decision that would improve it now, such as type hierarchy, an entrance, a complex transition, a tracked insert or a visual review.
+2. For an existing project, look for the user's brief, approved examples, brand rules, `DESIGN.md` if relevant, and decisions already made in the edit. Carry forward its visual identity, pacing and chosen tools. Use the new request to resolve what changes and preserve the rest. For a one-off task, take the reference from the request and the visible material.
+3. Choose the most specific available skill or reference for the current decision. Add a second when it handles a different part of the job, such as choreography followed by a renderer. Revisit the choice when the next scene poses a different problem. Prefer the established technique for repeated scenes unless a change serves the brief.
+4. Resolve skills from what the session exposes and read the applicable instructions. Respect explicit-only settings and the user's named choices. Skills are optional collaborators. If one is unavailable, use the appropriate Concat reference or equivalent tool available for the task. Keep permissions and project scope unchanged.
+
+## Match the task to the reference
+
+| Current decision | Starting point | How to use it in this edit |
+| --- | --- | --- |
+| Choose or match a motion style | [15 motion graphics styles](motion-styles.md) | Select a style for the scene, adapt its prompt and pick the visual cues that support the message. The example's duration and production stack are adjustable. |
+| Design a title, animated poster, cover or end card | The project's design assets and [Motion and compositing](motion.md) | Borrow hierarchy, type, spacing, colour and art direction from design guidance when useful. Compose for the video frame, real reading time and platform overlays. Keep type editable if the piece will be revised. |
+| Design or polish an actual interface | [`impeccable`](https://github.com/pbakaus/impeccable) for interface craft, [`awwwards`](https://github.com/juliobsz/skills) for an actual web project with an ambitious visual brief | If the deliverable is a video graphic, borrow only the relevant design principles. Full web scaffolding, responsive interaction, SEO and website scoring apply to a web deliverable. Use [`jury`](https://github.com/juliobsz/skills) for reviews of actual websites. |
+| Develop an original mark for the piece | [`logo-design`](https://github.com/kaankiziltug/logo-design-skill) when logo or identity design is requested | Respect existing approved artwork. For a logo reveal, use the approved mark and route to motion unless redesign is within scope. |
+| Plan entrances, exits or multiple elements in motion | [`choreograph`](https://github.com/emilkowalski/skills) for a sequence, [`animate`](https://github.com/emilkowalski/skills) for implementing web animation, [`transitions-dev`](https://github.com/Jakubantalik/transitions.dev) for a suitable CSS recipe | Decide what leads, what follows and what holds. For native Concat layers, translate positions, times and easing into keyframes. Use the web implementation skill when the insert is HTML. |
+| Build a JavaScript insert | The existing stack and the narrow GSAP skill that fits, such as [`gsap-core`](https://github.com/greensock/gsap-skills) or [`gsap-timeline`](https://github.com/greensock/gsap-skills) | Add GSAP only when it suits the piece or the existing project. For frame rendering, drive animation from the target frame or time. Confirm duration and the first and last intended frames in the actual renderer. |
+| Design a brand-driven motion sequence | [`motionmaxxing`](https://github.com/Tejashmakwana/motionmaxxing) for motion direction when the piece benefits from it | Use its visual development and motion principles for the requested sequence. Let the project brief determine the tool and how much of the film it affects. |
+| Illustrate a system, object or mechanism | [`anatomy`](https://github.com/wheresryan22/anatomy) for a technical isometric SVG, [`colorfigures`](https://april-zhu.com/colorfigures) for an illustrated object, [`3dviz-pro-max`](https://github.com/viettranx/3dviz-pro-max) for a spatial scene | Use the attributes that improve the explanation. Set the view and expose only the motions the viewer needs to see at the time the narration refers to them. |
+| Demonstrate a product interface | Actual captures for product claims, [`stageshow`](https://github.com/benjitaylor/skills) for a clearly illustrative mockup, [`video-shotcraft`](https://github.com/Vincentwei1021/video-shotcraft) for a specifically chosen capture-driven Remotion shot | Choose footage based on what the scene should prove. For an externally rendered shot, keep the source and exact trim range available. |
+| Render a precomposed animation | [`hyperframes`](https://github.com/heygen-com/hyperframes) for HTML-based video when it fits, or [`remotion-best-practices`](https://github.com/remotion-dev/skills) and its relevant specialist for a Remotion composition | Keep the project's existing renderer when it works. Use [Motion and compositing](motion.md) for the hand-off to Concat and test the insert on the destination timeline before rendering the whole piece. |
+| Review timing, type or the finished cut | [Editorial decisions](editorial.md), [Sound, colour and delivery](finish.md), and any specialist whose scope fits the requested review | Review the actual frames and audio at final size. Evaluate legibility, holds, cut points and sound sync. Use browser animation or performance guidance only if the material under review includes that implementation. |
+
+## Worked examples
+
+- **“A calm 30-second interview for mobile, using only our footage.”** Start on a sentence that names the problem. Keep the speaker's audio continuous, cut to a supplied detail for evidence and use branded reading captions. Use Concat alone.
+- **“Turn our event poster into an eight-second teaser. Here are the logo and website.”** Check the supplied logo and infer the visual hierarchy from the site. Hold the date for reading. Try native title keys. For interlocking type and shapes, use choreography guidance, build a GSAP timeline and render the graphic with the available HTML renderer. Keep the final date editable in Concat.
+- **“Show three product actions in 20 seconds, with a counter in the corner.”** Use actual captures for the three actions. Consult video-shotcraft for shot planning and Remotion for the frame-timed counter if present. Otherwise use three editable numeric titles. Check each count against the recorded action.
+- **“Just fix the subtitle timing.”** Keep the existing mode, typography and edit. Skip intake and external renderers. Align the affected entries to the final voice and review the boundaries.

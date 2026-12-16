@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.0
+
+- Start new videos with a five-question creative brief covering audience, delivery, direction, brand assets and available resources. Focused revisions reuse existing decisions.
+- Choose software and optional skills by scene, with linked sources, worked examples and native editing alternatives.
+- See the Made by Ian showreel and Spanish short in both guides. The project page links to the demo videos. The installable skill lives in `skills/social-video-concat/` and contains only the skill files and licence.
+
 ## v1.0.0
 
 First release of Social Video for Concat.
