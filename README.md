@@ -10,10 +10,19 @@ Turn a script, raw footage or a rough cut into a short vertical video with an ed
 
 ## Videos by Made by Ian
 
-| Showreel · English | A contratiempo · Spanish |
+| Showreel · English · 34.5 s | A contratiempo · Spanish · 20.7 s |
 | :---: | :---: |
-| [<img src="assets/showreel.png" width="228" alt="Open the Social Video for Concat showreel">](assets/demos/showreel.mp4) | [<img src="assets/a-contratiempo.png" width="228" alt="Open A contratiempo">](assets/demos/a-contratiempo.mp4) |
-| [Open video · 34.5 s](assets/demos/showreel.mp4) | [Open video · 20.7 s](assets/demos/a-contratiempo.mp4) |
+| https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
+
+<details>
+<summary>View original covers</summary>
+
+<p>
+  <img src="assets/showreel.png" width="228" alt="Social Video for Concat — Showreel">
+  <img src="assets/a-contratiempo.png" width="228" alt="A contratiempo — Este vídeo lo editó una IA">
+</p>
+
+</details>
 
 ## How the edit takes shape
 

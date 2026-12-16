@@ -10,10 +10,19 @@ Convierte un guion, tus grabaciones o un primer montaje en un vídeo vertical co
 
 ## Vídeos de Made by Ian
 
-| Showreel · Inglés | A contratiempo · Español |
+| Showreel · Inglés · 34,5 s | A contratiempo · Español · 20,7 s |
 | :---: | :---: |
-| [<img src="assets/showreel.png" width="228" alt="Abrir el showreel de Social Video for Concat">](assets/demos/showreel.mp4) | [<img src="assets/a-contratiempo.png" width="228" alt="Abrir A contratiempo">](assets/demos/a-contratiempo.mp4) |
-| [Abrir vídeo · 34,5 s](assets/demos/showreel.mp4) | [Abrir vídeo · 20,7 s](assets/demos/a-contratiempo.mp4) |
+| https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
+
+<details>
+<summary>Ver portadas originales</summary>
+
+<p>
+  <img src="assets/showreel.png" width="228" alt="Social Video for Concat — Showreel">
+  <img src="assets/a-contratiempo.png" width="228" alt="A contratiempo — Este vídeo lo editó una IA">
+</p>
+
+</details>
 
 ## Cómo se decide el montaje
 
