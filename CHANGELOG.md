@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3.0
+
+- Get a first-use check for available tools and choose Essential, Creative, Advanced or your current setup. Ask the agent to check dependencies again at any time.
+- Receive suggestions for a specific shot alongside an alternative using existing tools. Approve the proposed tools and installation scope before anything changes.
+- Keep focused revisions free of setup prompts. The ZIP and CLI still install only Social Video for Concat.
+
 ## v1.2.0
 
 - Choose Cinetic Studio for particle morphs, contour reveals, moving bands, changes of focus and contact lighting. The routing guide explains when to keep the effect in Concat or use an existing animation setup.

@@ -64,12 +64,23 @@ Add `--global` for a user-wide install. Back up any local customisations before 
 
 ### Install from ZIP
 
-Download [the v1.2.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.2.0/social-video-concat-v1.2.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
+Download [the v1.3.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.3.0/social-video-concat-v1.3.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
 
 | Agent | Project directory | User directory |
 | --- | --- | --- |
 | [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/` | `~/.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `~/.claude/skills/` |
+
+### First use
+
+The CLI and ZIP install only the skill. On first use, the agent checks what it can access and recommends a profile. Ask “Check my Social Video for Concat dependencies” to run setup again at any time.
+
+- **Essential** covers Concat and its MCP connection for editing, with FFmpeg and FFprobe for optional export checks.
+- **Creative** adds animation options with GSAP, Remotion, HyperFrames and Motionmaxxing.
+- **Advanced** adds Cinetic Studio, Video Shotcraft and design or VFX tools suited to the shot.
+- **Keep my current setup** continues without installing anything.
+
+Before installation, the agent explains what is missing, what it enables and where it would be installed. You choose what to approve. For a specific effect, the agent can suggest an add-on and offer an alternative using your current tools. [Setup guide](skills/social-video-concat/references/setup.md)
 
 ### Connect the editor
 

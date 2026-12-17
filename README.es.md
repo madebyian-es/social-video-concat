@@ -64,12 +64,23 @@ Añade `--global` para instalarla en tu perfil de usuario. Guarda una copia de t
 
 ### Instalación desde un ZIP
 
-Descarga el [ZIP de la versión 1.2.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.2.0/social-video-concat-v1.2.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
+Descarga el [ZIP de la versión 1.3.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.3.0/social-video-concat-v1.3.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
 
 | Agente | Carpeta del proyecto | Carpeta de usuario |
 | --- | --- | --- |
 | [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/` | `~/.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `~/.claude/skills/` |
+
+### Primera ejecución
+
+La instalación por terminal o ZIP solo añade la skill. Al usarla por primera vez, el agente comprueba qué herramientas puede utilizar y te sugiere un perfil. Puedes pedir «Revisa mis dependencias de Social Video for Concat» en cualquier momento.
+
+- **Esencial** incluye Concat y su conexión MCP para editar. FFmpeg y FFprobe ayudan a revisar las exportaciones.
+- **Creativa** añade opciones de animación con GSAP, Remotion, HyperFrames y Motionmaxxing.
+- **Avanzada** suma Cinetic Studio, Video Shotcraft y herramientas de diseño y efectos según el plano.
+- **Seguir con lo que tengo** permite trabajar sin instalar nada.
+
+Antes de instalar, el agente explica qué falta, para qué sirve y dónde se instalaría. Tú decides qué autorizas. Si hace falta un efecto concreto, puede sugerir un complemento y ofrecer una alternativa con tus herramientas. [Guía de configuración](skills/social-video-concat/references/setup.md)
 
 ### Conectar el editor
 

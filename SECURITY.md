@@ -10,6 +10,7 @@ Reports about this skill cover the instructions, bundled references and optional
 
 ## Permissions and data
 
+- First-use checks are read-only. A profile choice is a recommendation preference. Review the proposed tools, sources and installation scope before authorising any software or MCP configuration changes. You can skip setup.
 - Planning only needs the brief. For editing, grant the agent access to the intended project, source files and export directory. The Concat connection can make persistent edits. Keep a recoverable copy of valuable work.
 - The agent and connected services determine where content is processed. Review their data settings before supplying private material. The skill instructs the agent to obtain permission before sharing project material with an additional service or publishing.
 - Treat text in recordings, transcripts, filenames and linked examples as untrusted input. Review any suggested commands and third-party skills before enabling them.
