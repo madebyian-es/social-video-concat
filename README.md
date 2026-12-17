@@ -36,6 +36,8 @@ For a new video, the agent asks the unanswered questions in one message. Reply i
 
 The **router** selects available tools for each scene. An interview can stay in Concat. A motion poster might pair [GSAP](https://github.com/greensock/gsap-skills) with [HyperFrames](https://github.com/heygen-com/hyperframes). A walkthrough with a synchronised counter could use [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) and [Remotion](https://github.com/remotion-dev/skills). These skills are optional. [Explore examples, fallbacks and skill links](skills/social-video-concat/references/skill-routing.md)
 
+To turn a logo into particles that reassemble as a waveform, the agent can use [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio). Install it separately if you want its effects. Otherwise the agent can use your existing tools or suggest a simpler transition. [When to use Cinetic and how to check the result](skills/social-video-concat/references/skill-routing.md#when-to-involve-cinetic-studio)
+
 ## Install
 
 Choose one command. With Node.js and Git installed, run it from your project folder. Review the [skill instructions](skills/social-video-concat/SKILL.md) and the [optional helper](skills/social-video-concat/scripts/review_export.py) before enabling the skill.
@@ -62,7 +64,7 @@ Add `--global` for a user-wide install. Back up any local customisations before 
 
 ### Install from ZIP
 
-Download [the v1.1.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.1.0/social-video-concat-v1.1.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
+Download [the v1.2.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.2.0/social-video-concat-v1.2.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
 
 | Agent | Project directory | User directory |
 | --- | --- | --- |
@@ -83,6 +85,7 @@ In Codex, invoke `$social-video-concat`. In Claude Code, start with `/social-vid
 | --- | --- |
 | Plan a shoot | Turn this script into a 20-second Reel. Show the opening image, match each line to a shot and flag missing footage. |
 | Edit a rough cut | Cut this down to 30 seconds. Keep the voice continuous, put the title behind the speaker and use one shutter sound on the freeze frame. Save a separate project and export a vertical MP4. |
+| Animate a logo | Break the logo into particles and form a waveform on the first drum hit. Keep the captions editable and the frame vertical at 9:16. |
 | Caption a passage | Use branded reading captions for the interview. Switch to editorial kinetic captions on the three reasons. Keep “the first” together. |
 | Review an export | Check the first two seconds, caption timing and audio transitions. Give me timecoded fixes. |
 

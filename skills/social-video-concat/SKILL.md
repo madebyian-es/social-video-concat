@@ -1,7 +1,7 @@
 ---
 name: social-video-concat
 license: MIT
-description: Plan, edit, finish, or review short social videos in Concat, including Reels, TikToks, and Shorts. Use for scripts and shot plans, footage-led cuts, motion inserts, cutouts and masks, glow titles, flash and film-burn transitions, branded reading captions (lectura de marca), word-synced kinetic captions (cinético editorial), sound effects, music and voice, colour, and verified vertical exports.
+description: Plan, edit, finish, or review short social videos in Concat, including Reels, TikToks, and Shorts. Use for scripts and shot plans, footage-led cuts, motion graphics, particle morphs, compositing and VFX, cutouts and masks, glow titles, flash and film-burn transitions, branded reading captions (lectura de marca), word-synced kinetic captions (cinético editorial), sound effects, music and voice, colour, and verified vertical exports.
 ---
 
 # Social video in Concat
@@ -61,7 +61,7 @@ Use Concat's MCP tools if connected. Discover the live version and available ope
 
 ## Open only the references needed
 
-The [software and skill router](references/skill-routing.md) includes worked examples and links to optional tools and skills. Use it per scene when choosing design guidance, a motion technique or an external renderer. Keep routine edits in Concat.
+The [software and skill router](references/skill-routing.md) includes worked examples and links to optional tools and skills. Use it per scene when choosing design guidance, a motion technique or an external renderer. Keep routine edits in Concat. For complex motion graphics, animated type that transforms into imagery, particle morphs, masks driven by contours or contact lighting, consider [Cinetic Studio](references/skill-routing.md#when-to-involve-cinetic-studio) before storyboarding. It can also help source sound cues, measure pacing and compare music at matched levels.
 
 - [Editorial decisions](references/editorial.md) for scripts, shot selection, pacing, cuts, platform variants and analytics.
 - [Concat workflow](references/concat.md) for project safety, layer order, editing and rendering.

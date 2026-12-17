@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.0
+
+- Choose Cinetic Studio for particle morphs, contour reveals, moving bands, changes of focus and contact lighting. The routing guide explains when to keep the effect in Concat or use an existing animation setup.
+- Check the transition against adjacent footage, preserve editable captions and retain the source for rendered inserts.
+- Find sound cues, compare music at matched levels and review pacing with optional Studio tools.
+
+Cinetic Studio is a separate, optional skill. The Concat ZIP adds no dependencies. All eight effects were rendered in standalone tests, including a vertical 9:16 preview. Test the insert in your installed Concat build before finishing the edit.
+
 ## v1.1.0
 
 - Start new videos with a five-question creative brief covering audience, delivery, direction, brand assets and available resources. Focused revisions reuse existing decisions.

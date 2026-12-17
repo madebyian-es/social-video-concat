@@ -36,6 +36,8 @@ Al empezar un vídeo nuevo, el agente reúne las preguntas pendientes en un solo
 
 El **router** elige herramientas por plano entre las que tienes disponibles. Una entrevista puede resolverse en Concat. Para un cartel animado, puede combinar [GSAP](https://github.com/greensock/gsap-skills) con [HyperFrames](https://github.com/heygen-com/hyperframes). Para una demo con capturas y un contador sincronizado, puede recurrir a [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) y [Remotion](https://github.com/remotion-dev/skills). Cada una de estas skills es opcional. [Ver ejemplos, alternativas y enlaces a las skills](skills/social-video-concat/references/skill-routing.md)
 
+Para convertir un logo en partículas que se reúnen formando una onda de audio, el agente puede recurrir a [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio). Se instala por separado. Sin ella, el agente puede usar las herramientas del proyecto o proponer una transición más sencilla. [Cuándo usar Cinetic y cómo comprobar el resultado](skills/social-video-concat/references/skill-routing.md#when-to-involve-cinetic-studio)
+
 ## Instalación
 
 Elige un comando y ejecútalo desde la carpeta del proyecto con Node.js y Git instalados. Antes de activar la skill, revisa [sus instrucciones](skills/social-video-concat/SKILL.md) y el [verificador opcional](skills/social-video-concat/scripts/review_export.py).
@@ -62,7 +64,7 @@ Añade `--global` para instalarla en tu perfil de usuario. Guarda una copia de t
 
 ### Instalación desde un ZIP
 
-Descarga el [ZIP de la versión 1.1.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.1.0/social-video-concat-v1.1.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
+Descarga el [ZIP de la versión 1.2.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.2.0/social-video-concat-v1.2.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
 
 | Agente | Carpeta del proyecto | Carpeta de usuario |
 | --- | --- | --- |
@@ -83,6 +85,7 @@ En Codex empieza con `$social-video-concat`. En Claude Code usa `/social-video-c
 | --- | --- |
 | Preparar un rodaje | Convierte este guion en un reel de 20 segundos. Define la primera imagen, asigna un plano a cada frase e identifica qué falta grabar. |
 | Editar un borrador | Reduce el montaje a 30 segundos. Mantén la voz continua, coloca el título detrás de la persona y usa un sonido de obturador al congelar la imagen. Guarda otro proyecto y exporta un MP4 vertical. |
+| Animar un logo | Haz que el logo se deshaga en partículas y forme una onda en el primer golpe de batería. Conserva los subtítulos editables y el formato 9:16. |
 | Subtitular | Usa lectura de marca para la entrevista y cinético editorial cuando enumero los tres motivos. Mantén «el primero» en una sola entrada. |
 | Revisar la entrega | Comprueba los dos primeros segundos, la sincronía de los subtítulos y los cambios de sonido. Indícame en qué segundo harías cada corrección. |
 
