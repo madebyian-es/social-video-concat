@@ -38,6 +38,12 @@ The **router** selects available tools for each scene. An interview can stay in 
 
 To turn a logo into particles that reassemble as a waveform, the agent can use [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio). Install it separately if you want its effects. Otherwise the agent can use your existing tools or suggest a simpler transition. [When to use Cinetic and how to check the result](skills/social-video-concat/references/skill-routing.md#when-to-involve-cinetic-studio)
 
+### Find a movement by describing it
+
+“Que los tres rótulos entren en cascada, sin rebote” points to [stagger](https://animacedario.com/#stagger). The agent offsets the three title entrances and lets each settle without bouncing. Ask for the name alone and the project stays untouched.
+
+Browse [Animacedario](https://animacedario.com/) online or install the [official skill](https://animacedario.com/skill/) separately for offline lookup and previews. With that skill and Python 3.8+ installed, try `python3 scripts/search_motion.py "que se pase un pelín"` from the Social Video for Concat skill folder. [Local search helper](skills/social-video-concat/scripts/search_motion.py) · [Routing examples](skills/social-video-concat/references/skill-routing.md#when-to-consult-animacedario)
+
 ## Install
 
 Choose one command. With Node.js and Git installed, run it from your project folder. Review the [skill instructions](skills/social-video-concat/SKILL.md) and the [optional helper](skills/social-video-concat/scripts/review_export.py) before enabling the skill.
@@ -64,7 +70,7 @@ Add `--global` for a user-wide install. Back up any local customisations before 
 
 ### Install from ZIP
 
-Download [the v1.3.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.3.0/social-video-concat-v1.3.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
+Download [the v1.4.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.4.0/social-video-concat-v1.4.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
 
 | Agent | Project directory | User directory |
 | --- | --- | --- |
@@ -76,7 +82,7 @@ Download [the v1.3.0 ZIP](https://github.com/madebyian-es/social-video-concat/re
 The CLI and ZIP install only the skill. On first use, the agent checks what it can access and recommends a profile. Ask “Check my Social Video for Concat dependencies” to run setup again at any time.
 
 - **Essential** covers Concat and its MCP connection for editing, with FFmpeg and FFprobe for optional export checks.
-- **Creative** adds animation options with GSAP, Remotion, HyperFrames and Motionmaxxing.
+- **Creative** suggests Animacedario for motion lookup and animation options with GSAP, Remotion, HyperFrames and Motionmaxxing.
 - **Advanced** adds Cinetic Studio, Video Shotcraft and design or VFX tools suited to the shot.
 - **Keep my current setup** continues without installing anything.
 
@@ -121,6 +127,8 @@ The helper checks the file and samples frames. Review the finished cut with soun
 - [15 motion styles with Spanish prompts](skills/social-video-concat/references/motion-styles.md) · [Optional specialist skills](skills/social-video-concat/references/skill-routing.md)
 
 ## Compatibility and credits
+
+[Animacedario](https://animacedario.com/) is by [Máximo Gavete](https://github.com/omixam/animacedario). Its dictionary, demos and skill are distributed separately.
 
 The editing notes include checks with Concat 0.2.11. Both caption modes were tested on macOS with Concat 0.2.13. Editor features depend on the installed build and connector. See [release notes](CHANGELOG.md) for the scope of testing.
 

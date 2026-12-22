@@ -38,6 +38,12 @@ El **router** elige herramientas por plano entre las que tienes disponibles. Una
 
 Para convertir un logo en partículas que se reúnen formando una onda de audio, el agente puede recurrir a [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio). Se instala por separado. Sin ella, el agente puede usar las herramientas del proyecto o proponer una transición más sencilla. [Cuándo usar Cinetic y cómo comprobar el resultado](skills/social-video-concat/references/skill-routing.md#when-to-involve-cinetic-studio)
 
+### Buscar un movimiento por cómo lo describes
+
+«Que los tres rótulos entren en cascada, sin rebote» lleva a [escalonamiento](https://animacedario.com/#stagger). El agente desfasa el inicio de cada rótulo y conserva la frenada suave. Si solo preguntas cómo se llama el gesto, deja el proyecto intacto.
+
+Consulta [Animacedario](https://animacedario.com/) en la web o instala la [skill oficial](https://animacedario.com/skill/) por separado para buscar y ver ejemplos sin conexión. Con la skill instalada y Python 3.8 o posterior, prueba `python3 scripts/search_motion.py "que se pase un pelín"` desde la carpeta de Social Video for Concat. [Buscador local](skills/social-video-concat/scripts/search_motion.py) · [Ejemplos y decisiones del router](skills/social-video-concat/references/skill-routing.md#when-to-consult-animacedario)
+
 ## Instalación
 
 Elige un comando y ejecútalo desde la carpeta del proyecto con Node.js y Git instalados. Antes de activar la skill, revisa [sus instrucciones](skills/social-video-concat/SKILL.md) y el [verificador opcional](skills/social-video-concat/scripts/review_export.py).
@@ -64,7 +70,7 @@ Añade `--global` para instalarla en tu perfil de usuario. Guarda una copia de t
 
 ### Instalación desde un ZIP
 
-Descarga el [ZIP de la versión 1.3.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.3.0/social-video-concat-v1.3.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
+Descarga el [ZIP de la versión 1.4.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.4.0/social-video-concat-v1.4.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
 
 | Agente | Carpeta del proyecto | Carpeta de usuario |
 | --- | --- | --- |
@@ -76,7 +82,7 @@ Descarga el [ZIP de la versión 1.3.0](https://github.com/madebyian-es/social-vi
 La instalación por terminal o ZIP solo añade la skill. Al usarla por primera vez, el agente comprueba qué herramientas puede utilizar y te sugiere un perfil. Puedes pedir «Revisa mis dependencias de Social Video for Concat» en cualquier momento.
 
 - **Esencial** incluye Concat y su conexión MCP para editar. FFmpeg y FFprobe ayudan a revisar las exportaciones.
-- **Creativa** añade opciones de animación con GSAP, Remotion, HyperFrames y Motionmaxxing.
+- **Creativa** sugiere Animacedario para buscar movimientos y opciones de animación con GSAP, Remotion, HyperFrames y Motionmaxxing.
 - **Avanzada** suma Cinetic Studio, Video Shotcraft y herramientas de diseño y efectos según el plano.
 - **Seguir con lo que tengo** permite trabajar sin instalar nada.
 
@@ -121,6 +127,8 @@ El verificador comprueba el archivo y extrae fotogramas. Reproduce el montaje co
 - [15 estilos de motion graphics con prompts en español](skills/social-video-concat/references/motion-styles.md) · [Skills complementarias opcionales](skills/social-video-concat/references/skill-routing.md)
 
 ## Compatibilidad y créditos
+
+[Animacedario](https://animacedario.com/) es obra de [Máximo Gavete](https://github.com/omixam/animacedario). Su diccionario, sus demos y su skill se distribuyen por separado.
 
 La guía incluye comprobaciones realizadas con Concat 0.2.11. Ambos modos de subtitulado se probaron en macOS con Concat 0.2.13. Las funciones disponibles dependen de la versión instalada y del conector. [Notas de la versión](CHANGELOG.md)
 

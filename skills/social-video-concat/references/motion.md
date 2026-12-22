@@ -2,7 +2,7 @@
 
 Choose an effect for a visual problem. Define what moves, what stays anchored, where it starts and ends, and what the viewer should notice. For a phone, check the crucial state at actual display size.
 
-For style selection and prompt ideas, use the [15 motion graphics styles](motion-styles.md). For particles, contour reveals, moving bands, focus changes or light that follows a contact, check [Cinetic Studio techniques and selection tests](skill-routing.md#when-to-involve-cinetic-studio) before building the insert.
+For a gesture described in words, [look it up in Animacedario](skill-routing.md#when-to-consult-animacedario) and decide how to time it in the shot. For style selection and prompt ideas, use the [15 motion graphics styles](motion-styles.md). For particles, contour reveals, moving bands, focus changes or light that follows a contact, check [Cinetic Studio techniques and selection tests](skill-routing.md#when-to-involve-cinetic-studio) before building the insert.
 
 ## Build native when the result stays editable
 

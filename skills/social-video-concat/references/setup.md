@@ -21,7 +21,7 @@ Report **ready**, **missing** and **unverified** separately. Give a short reason
 | Profile | Suggested resources | What they enable |
 | --- | --- | --- |
 | Essential · Esencial | [Concat and its MCP connection](https://concatenate.pages.dev/docs/transports/mcp/) for editing. [FFmpeg and FFprobe](https://ffmpeg.org/download.html) for optional media checks. The bundled review helper also uses Python 3.8+. | Edit clips and captions, then inspect an export. Planning works with the skill alone. |
-| Creative · Creativa | Essential plus GSAP for choreography, Remotion for frame-based React graphics, HyperFrames for HTML video and Motionmaxxing for art direction. | Animate titles, posters and product sequences. Use the existing renderer when it fits. |
+| Creative · Creativa | Essential plus [Animacedario](skill-routing.md#when-to-consult-animacedario) for motion vocabulary, GSAP for choreography, Remotion for frame-based React graphics, HyperFrames for HTML video and Motionmaxxing for art direction. | Animate titles, posters and product sequences. Use the existing renderer when it fits. |
 | Advanced · Avanzada | Creative plus Cinetic Studio for compositing, Video Shotcraft for capture-led demos and design guidance such as Impeccable for interface work. Include only the VFX libraries needed for the chosen shot. | Build particle transformations, reveals and depth effects, or time a product recording to a beat. |
 | Keep my current setup · Seguir con lo que tengo | Use only available resources. | Continue without installing anything. |
 
@@ -34,6 +34,10 @@ Example for a first edit, assuming the checks support it:
 ## Offer only what helps
 
 When a specific task would benefit from a missing component, explain the visible benefit, name the smallest useful addition and offer a practical alternative. Avoid repeating a declined suggestion. If the user asks for existing tools only, take the alternative directly. For a required missing capability, state the limitation and complete the independent work.
+
+For recurring motion lookups or offline previews, suggest [Máximo Gavete’s official Animacedario skill](https://animacedario.com/skill/) in Creative or Advanced. Check for an existing installation first. The [web dictionary](https://animacedario.com/) works independently. The [optional search helper](../scripts/search_motion.py) needs Python 3.8+ and a local dictionary. Neither is needed to edit in Concat.
+
+> Para buscar gestos como «que se pase un pelín» podemos consultar Animacedario en la web. Si vas a hacerlo a menudo, su skill permite buscar y ver ejemplos sin conexión. ¿Prefieres la web o instalar la skill oficial?
 
 > Para que el logo se deshaga en partículas y forme una onda puedo usar Cinetic Studio. Con las herramientas actuales puedo hacer una transición por máscara. ¿Quieres revisar la instalación o prefieres la máscara?
 

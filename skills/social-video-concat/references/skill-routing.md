@@ -26,6 +26,7 @@ Check the current project stack, available skills and working tools separately. 
 
 | Current decision | Starting point | How to use it in this edit |
 | --- | --- | --- |
+| Identify, suggest or refine a gesture | [Animacedario by Máximo Gavete](#when-to-consult-animacedario) | Search by phrase or term. Choose the observable behaviour, then decide how to achieve it in the shot. |
 | Choose or match a motion style | [15 motion graphics styles](motion-styles.md) | Select a style for the scene, adapt its prompt and pick the visual cues that support the message. The example's duration and production stack are adjustable. |
 | Design a title, animated poster, cover or end card | The project's design assets and [Motion and compositing](motion.md) | Borrow hierarchy, type, spacing, colour and art direction from design guidance when useful. Compose for the video frame, real reading time and platform overlays. Keep type editable if the piece will be revised. |
 | Design or polish an actual interface | [`impeccable`](https://github.com/pbakaus/impeccable) for interface craft, [`awwwards`](https://github.com/juliobsz/skills) for an actual web project with an ambitious visual brief | If the deliverable is a video graphic, borrow only the relevant design principles. Full web scaffolding, responsive interaction, SEO and website scoring apply to a web deliverable. Use [`jury`](https://github.com/juliobsz/skills) for reviews of actual websites. |
@@ -38,6 +39,35 @@ Check the current project stack, available skills and working tools separately. 
 | Demonstrate a product interface | Actual captures for product claims, [`stageshow`](https://github.com/benjitaylor/skills) for a clearly illustrative mockup, [`video-shotcraft`](https://github.com/Vincentwei1021/video-shotcraft) for a specifically chosen capture-driven Remotion shot | Choose footage based on what the scene should prove. For an externally rendered shot, keep the source and exact trim range available. |
 | Render a precomposed animation | [`hyperframes`](https://github.com/heygen-com/hyperframes) for HTML-based video when it fits, or [`remotion-best-practices`](https://github.com/remotion-dev/skills) and its relevant specialist for a Remotion composition | Keep the project's existing renderer when it works. Use [Motion and compositing](motion.md) for the hand-off to Concat and test the insert on the destination timeline before rendering the whole piece. |
 | Review timing, type or the finished cut | [Editorial decisions](editorial.md), [Sound, colour and delivery](finish.md), and any specialist whose scope fits the requested review | Review the actual frames and audio at final size. Evaluate legibility, holds, cut points and sound sync. Use browser animation or performance guidance only if the material under review includes that implementation. |
+
+## When to consult Animacedario
+
+Use [Animacedario](https://animacedario.com/) by [Máximo Gavete](https://github.com/omixam) when someone describes a movement in everyday language, wants to identify a reference, asks for a motion prompt or wants to refine how a shot feels. For an open brief, suggest a gesture only when it helps the eye follow the action. Skip it for routine trims, static design and unrelated audio work.
+
+1. Identify the moving subject, anchor, cue and end state. Carry forward constraints such as “solo al salir” or “sin rebote”. For a question, prompt or review alone, stay within that request and leave the timeline untouched.
+2. If available, consult the [official `animacedario` skill](https://animacedario.com/skill/) and the relevant module. Search the Spanish expression or technical term in its Markdown tables, for example `tiempo.md` for timing, `grafismo.md` for type and transitions or `montaje.md` for sound against picture. Use `direccion.md` for mood and `correcciones.md` for refinements. Compare the defining movement with the brief. Search hits are candidates. A negated word can describe what to avoid.
+3. Preview a candidate in the skill's `assets/diccionario.html` or the [web dictionary](https://animacedario.com/) when available. Search with generic words only. If offline without a dictionary, describe the proposed gesture directly and disclose that the reference was unavailable. Never invent a match or imply a preview was watched.
+4. For an edit, translate the gesture to start, peak, settle and hold frames at the actual frame rate. Prefer editable Concat keys or audio trims. Use [motion styles](motion-styles.md) for art direction, GSAP with an available renderer for coordinated HTML layers, or [Cinetic Studio](#when-to-involve-cinetic-studio) for a transformation that needs compositing. Check the first, peak and last frames, reading time and sound sync at playback speed. Keep the chosen [caption mode](../SKILL.md#choose-a-caption-mode).
+5. When a reference informs an edit, credit the term, author and verified link in the handoff or project notes, for example “Movimiento inspirado en [Stagger](https://animacedario.com/#stagger) · Animacedario, Máximo Gavete”. Keep credits off the picture unless requested. Create original motion with authorised assets. Check separate permissions before reusing a demo or its code.
+
+### Search locally
+
+From the Concat skill folder, the optional [Python 3.8+ lookup](../scripts/search_motion.py) reads the installed dictionary tables without a network request. It looks beside this skill, then in the user's `.agents/skills` and `.claude/skills` folders. Use `--skill-dir` for another trusted installation. Without Python, search the relevant table directly. Without a local copy, use the website and [offer the official skill](setup.md#offer-only-what-helps) if offline access would help.
+
+```sh
+python3 scripts/search_motion.py "que se pase un pelín"
+python3 scripts/search_motion.py "texto escalonado" --limit 1
+```
+
+### Routing checks
+
+| Request | Expected result |
+| --- | --- |
+| “¿Cómo se llama cuando se oye antes la voz del plano siguiente?” | [J-cut](https://animacedario.com/#j-cut). Answer without opening a project. For an explicit edit, lead with the incoming sound and check the cut by ear. |
+| “Que entren en cascada los tres rótulos, sin rebote.” | [Stagger](https://animacedario.com/#stagger). At 30 fps try starts at frames 0, 3 and 6 on separate title layers. Let them settle without crossing the target. Preserve reading captions. |
+| “Que se pase un pelín y vuelva una vez.” | [Overshoot](https://animacedario.com/#overshoot). Move just beyond the target and return once. For “sin pasarse” remove the crossing. |
+| “Solo dame un prompt para que entren por letras.” | Use [Text stagger](https://animacedario.com/#text-stagger) to describe order, offset and a readable hold. Return only the prompt. |
+| “Haz que el logo se convierta en partículas, pero conserva la salida.” | Use the dictionary if the gesture needs clarification. Route the particle work to Cinetic or an existing compositor. Preserve the approved exit. |
 
 ## When to involve Cinetic Studio
 

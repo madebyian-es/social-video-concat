@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.0
+
+- Find a gesture from a Spanish phrase or technical term using [Animacedario by Máximo Gavete](https://animacedario.com/). Route the result to editable Concat layers, choreography or compositing as the shot requires.
+- Suggest the [official skill](https://animacedario.com/skill/) for offline use in Creative and Advanced. The dictionary, demos and skill remain separate. The optional local lookup uses Python 3.8+ with no additional packages.
+- Keep name and prompt requests read-only, preserve existing caption choices and credit the reference in project notes when used.
+
 ## v1.3.0
 
 - Get a first-use check for available tools and choose Essential, Creative, Advanced or your current setup. Ask the agent to check dependencies again at any time.
