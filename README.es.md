@@ -1,6 +1,6 @@
 ![Social Video for Concat](assets/cover.png)
 
-[English](README.md) · [Instalación](#instalación) · [Ejemplos](#ejemplos) · [Seguridad](SECURITY.md) · [Cambios](CHANGELOG.md)
+[English](README.md) · [Instalación](#instalación) · [Ejemplos](#ejemplos) · [Créditos](#créditos) · [Seguridad](SECURITY.md) · [Cambios](CHANGELOG.md)
 
 # Social Video for Concat
 
@@ -70,7 +70,7 @@ Añade `--global` para instalarla en tu perfil de usuario. Guarda una copia de t
 
 ### Instalación desde un ZIP
 
-Descarga el [ZIP de la versión 1.4.0](https://github.com/madebyian-es/social-video-concat/releases/download/v1.4.0/social-video-concat-v1.4.0.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
+Descarga el [ZIP de la versión 1.4.1](https://github.com/madebyian-es/social-video-concat/releases/download/v1.4.1/social-video-concat-v1.4.1.zip) y descomprímelo. Copia la carpeta `social-video-concat` que contiene `SKILL.md` en una de las ubicaciones de la tabla. Si has clonado el repositorio completo, copia solo `skills/social-video-concat/`. Los vídeos y portadas pertenecen a la página del proyecto en GitHub.
 
 | Agente | Carpeta del proyecto | Carpeta de usuario |
 | --- | --- | --- |
@@ -126,12 +126,55 @@ El verificador comprueba el archivo y extrae fotogramas. Reproduce el montaje co
 - [Máscaras y composición](skills/social-video-concat/references/motion.md) · [Glow, transiciones y efectos sonoros](skills/social-video-concat/references/expressive-edits.md) · [Fuentes de recursos](skills/social-video-concat/references/media-sources.md)
 - [15 estilos de motion graphics con prompts en español](skills/social-video-concat/references/motion-styles.md) · [Skills complementarias opcionales](skills/social-video-concat/references/skill-routing.md)
 
-## Compatibilidad y créditos
-
-[Animacedario](https://animacedario.com/) es obra de [Máximo Gavete](https://github.com/omixam/animacedario). Su diccionario, sus demos y su skill se distribuyen por separado.
+## Compatibilidad
 
 La guía incluye comprobaciones realizadas con Concat 0.2.11. Ambos modos de subtitulado se probaron en macOS con Concat 0.2.13. Las funciones disponibles dependen de la versión instalada y del conector. [Notas de la versión](CHANGELOG.md)
 
-La guía de motion adapta material de la [galería de Vincentwei1021](https://github.com/Vincentwei1021/mg-styles-15). Este proyecto independiente se distribuye bajo [licencia MIT](LICENSE). Concat, las herramientas externas y los recursos enlazados tienen sus propias licencias.
+## Créditos
+
+**Editor.** Social Video for Concat es un proyecto independiente de Made by Ian. Utiliza [Concat](https://github.com/jub0t/Concat), de [Jareer A. · jub0t](https://github.com/jub0t), su [documentación](https://concatenate.pages.dev/docs/) y su [guía de MCP](https://concatenate.pages.dev/docs/transports/mcp/).
+
+**Material adaptado.** La [guía de estilos en español](skills/social-video-concat/references/motion-styles.md) adapta [15 Motion Design Styles](https://vincentwei1021.github.io/mg-styles-15/), de [Yihao · Vincentwei1021](https://github.com/Vincentwei1021/mg-styles-15). Cada ficha enlaza el prompt, el ejemplo y el código originales. La [licencia MIT](LICENSE) conserva el aviso de autoría.
+
+### Skills y colecciones opcionales
+
+El [router](skills/social-video-concat/references/skill-routing.md) sugiere estos proyectos según las necesidades de cada plano. Sus autores los distribuyen por separado. El [directorio de créditos](skills/social-video-concat/references/credits.md) se incluye en la descarga.
+
+| Skill o colección | Autoría | Uso en el vídeo |
+| --- | --- | --- |
+| [Animacedario](https://animacedario.com/) · [skill](https://animacedario.com/skill/) | [Máximo Gavete](https://github.com/omixam) · [GitHub](https://github.com/omixam/animacedario) | Vocabulario de animación y ejemplos interactivos |
+| [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) | [Leon Lin · Leonxlnx](https://github.com/Leonxlnx) | Composición, partículas, luz y revisión del ritmo |
+| [Motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | [Tejashmakwana](https://github.com/Tejashmakwana) | Dirección de movimiento para una marca |
+| [`choreograph` y `animate`](https://github.com/emilkowalski/skills) | [Emil Kowalski](https://github.com/emilkowalski) | Secuencias y animación web |
+| [`transitions-dev`](https://github.com/Jakubantalik/transitions.dev) | [Jakub Antalik](https://github.com/Jakubantalik) | Transiciones CSS |
+| [GSAP skills](https://github.com/greensock/gsap-skills) | [GreenSock](https://github.com/greensock) | Animación en JavaScript con `gsap-core` y `gsap-timeline` |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | [HeyGen](https://github.com/heygen-com) | Vídeo en HTML e insertos renderizados |
+| [Remotion skills](https://github.com/remotion-dev/skills) | [Remotion](https://github.com/remotion-dev) | `remotion-best-practices` y guías para vídeo por fotogramas en React |
+| [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | [Yihao · Vincentwei1021](https://github.com/Vincentwei1021) | Planos de producto a partir de capturas de pantalla |
+| [`stageshow`](https://github.com/benjitaylor/skills) | [Benji Taylor](https://github.com/benjitaylor) | Maquetas de interfaz para demostraciones |
+| [Impeccable](https://github.com/pbakaus/impeccable) | [Paul Bakaus](https://github.com/pbakaus) | Diseño y acabado de interfaces |
+| [`awwwards` y `jury`](https://github.com/juliobsz/skills) | [juliobsz](https://github.com/juliobsz) | Diseño y evaluación de sitios web |
+| [`logo-design`](https://github.com/kaankiziltug/logo-design-skill) | [Kaan Kızıltuğ](https://github.com/kaankiziltug) | Diseño de logos originales |
+| [Anatomy](https://github.com/wheresryan22/anatomy) | [Ryan · wheresryan22](https://github.com/wheresryan22) | Diagramas técnicos isométricos |
+| [Colorfigures](https://april-zhu.com/colorfigures) | April Zhu | Ilustración de objetos |
+| [`3dviz-pro-max`](https://github.com/viettranx/3dviz-pro-max) | [Viet Tran · viettranx](https://github.com/viettranx) | Escenas y visualización 3D |
+
+<details>
+<summary>Referencias de montaje, bancos de recursos y herramientas</summary>
+
+- **Montaje y sonido** · [C. J. Arellano](https://www.cjarellano.com/post/editing-12-hot-tips-for-video-editors) · [Joris Hermans](https://www.jorishermans.com/blog/5-tips-for-cinematic-video-editing)
+- **Narrativa de vídeo corto** · [Creator Insider · Jenny Hoyos & Todd Sherman](https://www.youtube.com/watch?v=_tWy-_otnUc) · [YouTube Shorts](https://blog.youtube/creator-and-artist-stories/youtube-shorts-deep-dive/)
+- **Guías de las plataformas** · [TikTok Creative Codes](https://ads.tiktok.com/business/en-US/creative-codes) · [Meta Reels](https://business-auth.facebook.com/business/learn/lessons/create-fb-ig-reels) · [Instagram Reels](https://business-auth.facebook.com/business/ads-guide/update/video/instagram-reels/outcome-engagement)
+- **Accesibilidad de los destellos** · [W3C · WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html)
+- **Vídeo, fotografía y archivos** · [Pexels](https://www.pexels.com/) · [Unsplash](https://unsplash.com/) ([permisos y marcas](https://help.unsplash.com/en/articles/2612329-releases-and-trademarks)) · [Wikimedia Commons](https://commons.wikimedia.org/)
+- **Música, efectos y vídeo de archivo** · [Mixkit](https://mixkit.co/free-stock-music/lo-fi-beats/) · [Pixabay](https://pixabay.com/music/) · [Freesound](https://freesound.org/)
+- **Bibliotecas de las plataformas** · [Meta Sound Collection](https://www.facebook.com/sound/collection/) · [TikTok Commercial Music Library](https://ads.tiktok.com/help/article/commercial-music-library?lang=en) · [YouTube Audio Library](https://support.google.com/youtube/answer/3376882)
+- **Animación y renderizado** · [GSAP](https://gsap.com/) · [Remotion](https://www.remotion.dev/) · [React](https://react.dev/) · [Three.js](https://threejs.org/) · [Blender](https://www.blender.org/)
+- **Procesamiento y revisión** · [FFmpeg & FFprobe](https://ffmpeg.org/download.html) · [Python](https://www.python.org/) · [NumPy](https://numpy.org/) · [OpenCV](https://opencv.org/)
+- **Instalación y guías de agentes** · [Agent Skills](https://agentskills.io/specification) · [Vercel Skills CLI](https://github.com/vercel-labs/skills) · [Node.js](https://nodejs.org/) · [Git](https://git-scm.com/) · [OpenAI Codex](https://developers.openai.com/codex/skills/) · [Anthropic Claude Code](https://code.claude.com/docs/en/skills)
+
+La [guía de recursos](skills/social-video-concat/references/media-sources.md) explica cómo comprobar las licencias. Acredita cada recurso y a su autor según las condiciones de uso.
+
+</details>
 
 El banner, las portadas y los vídeos son ejemplos de Made by Ian. La licencia MIT de la skill cubre las instrucciones y el código. Consulta con el autor antes de reutilizar el material de marca o los vídeos.

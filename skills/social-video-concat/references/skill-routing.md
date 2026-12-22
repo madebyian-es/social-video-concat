@@ -40,6 +40,12 @@ Check the current project stack, available skills and working tools separately. 
 | Render a precomposed animation | [`hyperframes`](https://github.com/heygen-com/hyperframes) for HTML-based video when it fits, or [`remotion-best-practices`](https://github.com/remotion-dev/skills) and its relevant specialist for a Remotion composition | Keep the project's existing renderer when it works. Use [Motion and compositing](motion.md) for the hand-off to Concat and test the insert on the destination timeline before rendering the whole piece. |
 | Review timing, type or the finished cut | [Editorial decisions](editorial.md), [Sound, colour and delivery](finish.md), and any specialist whose scope fits the requested review | Review the actual frames and audio at final size. Evaluate legibility, holds, cut points and sound sync. Use browser animation or performance guidance only if the material under review includes that implementation. |
 
+## Credit the work used in the edit
+
+Use the [credits directory](credits.md) to identify authors and original links. When a skill or creative reference shapes the result, credit it once in the existing handoff or project notes and say what it contributed. For example, “Composición de partículas con [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) de Leon Lin”. Include only contributions actually used. Keep suggestions separate. A name-only or prompt-only reply stays concise.
+
+For footage, music, fonts or other assets, follow the [source and licence guidance](media-sources.md). Preserve any required credit wording and placement. Otherwise keep credits off the picture unless the user requests them.
+
 ## When to consult Animacedario
 
 Use [Animacedario](https://animacedario.com/) by [Máximo Gavete](https://github.com/omixam) when someone describes a movement in everyday language, wants to identify a reference, asks for a motion prompt or wants to refine how a shot feels. For an open brief, suggest a gesture only when it helps the eye follow the action. Skip it for routine trims, static design and unrelated audio work.
@@ -48,7 +54,7 @@ Use [Animacedario](https://animacedario.com/) by [Máximo Gavete](https://github
 2. If available, consult the [official `animacedario` skill](https://animacedario.com/skill/) and the relevant module. Search the Spanish expression or technical term in its Markdown tables, for example `tiempo.md` for timing, `grafismo.md` for type and transitions or `montaje.md` for sound against picture. Use `direccion.md` for mood and `correcciones.md` for refinements. Compare the defining movement with the brief. Search hits are candidates. A negated word can describe what to avoid.
 3. Preview a candidate in the skill's `assets/diccionario.html` or the [web dictionary](https://animacedario.com/) when available. Search with generic words only. If offline without a dictionary, describe the proposed gesture directly and disclose that the reference was unavailable. Never invent a match or imply a preview was watched.
 4. For an edit, translate the gesture to start, peak, settle and hold frames at the actual frame rate. Prefer editable Concat keys or audio trims. Use [motion styles](motion-styles.md) for art direction, GSAP with an available renderer for coordinated HTML layers, or [Cinetic Studio](#when-to-involve-cinetic-studio) for a transformation that needs compositing. Check the first, peak and last frames, reading time and sound sync at playback speed. Keep the chosen [caption mode](../SKILL.md#choose-a-caption-mode).
-5. When a reference informs an edit, credit the term, author and verified link in the handoff or project notes, for example “Movimiento inspirado en [Stagger](https://animacedario.com/#stagger) · Animacedario, Máximo Gavete”. Keep credits off the picture unless requested. Create original motion with authorised assets. Check separate permissions before reusing a demo or its code.
+5. In the [handoff](#credit-the-work-used-in-the-edit), name the gesture and link to its verified example, such as “Movimiento inspirado en [Stagger](https://animacedario.com/#stagger) · Animacedario, Máximo Gavete”. Create original motion with authorised assets. Check separate permissions before reusing a demo or its code.
 
 ### Search locally
 

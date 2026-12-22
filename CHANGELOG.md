@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4.1
+
+- Find the creators and original links for the motion guide, optional skills, editing references, tools and media libraries in both READMEs and the [packaged credits](skills/social-video-concat/references/credits.md).
+- Credit the contributions used in each edit in the handoff. Keep optional recommendations separate and respect the attribution terms for individual assets.
+
 ## v1.4.0
 
 - Find a gesture from a Spanish phrase or technical term using [Animacedario by Máximo Gavete](https://animacedario.com/). Route the result to editable Concat layers, choreography or compositing as the shot requires.

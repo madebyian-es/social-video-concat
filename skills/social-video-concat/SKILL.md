@@ -71,6 +71,7 @@ Use Concat's MCP tools if connected. Discover the live version and available ope
 
 The [software and skill router](references/skill-routing.md) includes worked examples and links to optional tools and skills. Use it per scene when choosing design guidance, a motion technique or an external renderer. Keep routine edits in Concat. For complex motion graphics, animated type that transforms into imagery, particle morphs, masks driven by contours or contact lighting, consider [Cinetic Studio](references/skill-routing.md#when-to-involve-cinetic-studio) before storyboarding. It can also help source sound cues, measure pacing and compare music at matched levels.
 
+- [Credits and sources](references/credits.md) for the creators of recommended skills, editorial references and media libraries. Follow the [handoff guidance](references/skill-routing.md#credit-the-work-used-in-the-edit) for a specific edit.
 - [Editorial decisions](references/editorial.md) for scripts, shot selection, pacing, cuts, platform variants and analytics.
 - [Concat workflow](references/concat.md) for project safety, layer order, editing and rendering.
 - [Motion and compositing](references/motion.md) for masking, motion graphics, split screen, comment cards and transitions.
