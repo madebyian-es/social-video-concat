@@ -10,15 +10,73 @@ Turn a script, raw footage or a rough cut into a short vertical video with an ed
 
 ## Videos by Made by Ian
 
-| Osmo × H2S · 39.2 s | Felices fiestas · 9 s | Bloom Azul · 10 s |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/f387dda4-6874-4f75-9c1b-71138e1c875a | https://github.com/user-attachments/assets/429f6a75-d6a2-4bfa-9a30-2b0ac8498b18 | https://github.com/user-attachments/assets/c3462d1b-cc84-4545-b152-efb48bd6f0dd |
-| Two 3D-printed camera mounts, with close-ups and kinetic captions in Spanish. | A ribbon weaves through the lettering and folds into a holiday bow. | A blue flower scatters into particles before the IAN logo appears. |
+<table>
+<thead>
+<tr>
+<th width="33.33%" align="center">Osmo × H2S · 39.2 s</th>
+<th width="33.33%" align="center">Felices fiestas · 9 s</th>
+<th width="33.33%" align="center">Bloom Azul · 10 s</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">
 
-| Cinetic Studio · 12.8 s | Showreel · 34.5 s | A contratiempo · 20.7 s |
-| :---: | :---: | :---: |
-| https://github.com/user-attachments/assets/30eb7e98-1606-4c99-a16e-f088f6a5ffc0 | https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
-| Wipes, particles and shifts in focus. Silent motion study. | Cuts and titles timed to the music. In English. | Spanish narration with captions timed to the speaker’s delivery. |
+https://github.com/user-attachments/assets/f387dda4-6874-4f75-9c1b-71138e1c875a
+
+</td>
+<td align="center">
+
+https://github.com/user-attachments/assets/429f6a75-d6a2-4bfa-9a30-2b0ac8498b18
+
+</td>
+<td align="center">
+
+https://github.com/user-attachments/assets/c3462d1b-cc84-4545-b152-efb48bd6f0dd
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">Two 3D-printed camera mounts, with close-ups and kinetic captions in Spanish.</td>
+<td align="center" valign="top">A ribbon weaves through the lettering and folds into a holiday bow.</td>
+<td align="center" valign="top">A blue flower scatters into particles before the IAN logo appears.</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th width="33.33%" align="center">Cinetic Studio · 12.8 s</th>
+<th width="33.33%" align="center">Showreel · 34.5 s</th>
+<th width="33.33%" align="center">A contratiempo · 20.7 s</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">
+
+https://github.com/user-attachments/assets/30eb7e98-1606-4c99-a16e-f088f6a5ffc0
+
+</td>
+<td align="center">
+
+https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2
+
+</td>
+<td align="center">
+
+https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">Wipes, particles and shifts in focus. Silent motion study.</td>
+<td align="center" valign="top">Cuts and titles timed to the music. In English.</td>
+<td align="center" valign="top">Spanish narration with captions timed to the speaker’s delivery.</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary>View stills and covers</summary>
