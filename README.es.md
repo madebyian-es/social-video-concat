@@ -1,6 +1,6 @@
 ![Social Video for Concat](assets/cover.png)
 
-[English](README.md) · [Instalación](#instalación) · [Ejemplos](#ejemplos) · [Créditos](#créditos) · [Seguridad](SECURITY.md) · [Cambios](CHANGELOG.md)
+[English](README.md) · [Vídeos](#vídeos-de-made-by-ian) · [Instalación](#instalación) · [Ejemplos](#ejemplos) · [Créditos](#créditos) · [Seguridad](SECURITY.md) · [Cambios](CHANGELOG.md)
 
 # Social Video for Concat
 
@@ -10,16 +10,27 @@ Convierte un guion, tus grabaciones o un primer montaje en un vídeo vertical co
 
 ## Vídeos de Made by Ian
 
-| Showreel · Inglés · 34,5 s | A contratiempo · Español · 20,7 s |
-| :---: | :---: |
-| https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
+| Osmo × H2S · 39,2 s | Felices fiestas · 9 s | Bloom Azul · 10 s |
+| :---: | :---: | :---: |
+| https://github.com/user-attachments/assets/f387dda4-6874-4f75-9c1b-71138e1c875a | https://github.com/user-attachments/assets/429f6a75-d6a2-4bfa-9a30-2b0ac8498b18 | https://github.com/user-attachments/assets/c3462d1b-cc84-4545-b152-efb48bd6f0dd |
+| Dos soportes impresos en 3D, con planos de detalle y subtítulos cinéticos. | Una cinta de colores enlaza las letras y se pliega hasta formar un lazo. | Una flor se deshace en partículas y da paso a la firma de IAN. |
+
+| Cinetic Studio · 12,8 s | Showreel · 34,5 s | A contratiempo · 20,7 s |
+| :---: | :---: | :---: |
+| https://github.com/user-attachments/assets/30eb7e98-1606-4c99-a16e-f088f6a5ffc0 | https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
+| Barridos, partículas y cambios de foco. Sin audio. | Montaje y títulos al ritmo de la música. En inglés. | Narración en español y palabras sincronizadas con la voz. |
 
 <details>
-<summary>Ver portadas originales</summary>
+<summary>Ver fotogramas y portadas</summary>
 
 <p>
-  <img src="assets/showreel.png" width="228" alt="Social Video for Concat — Showreel">
-  <img src="assets/a-contratiempo.png" width="228" alt="A contratiempo — Este vídeo lo editó una IA">
+  <img src="assets/osmo-h2s.jpg" width="30%" alt="Comparativa de dos soportes para la Osmo">
+  <img src="assets/felices-fiestas.jpg" width="30%" alt="Lazo de colores entre las palabras Felices fiestas">
+  <img src="assets/bloom-azul.jpg" width="30%" alt="Flor azul sobre ondas de color crema">
+  <br>
+  <img src="assets/cinetic-studio.jpg" width="30%" alt="Flor amarilla sobre una espiral azul">
+  <img src="assets/showreel.png" width="30%" alt="Social Video for Concat — Showreel">
+  <img src="assets/a-contratiempo.png" width="30%" alt="A contratiempo — Este vídeo lo editó una IA">
 </p>
 
 </details>

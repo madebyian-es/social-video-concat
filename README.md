@@ -1,6 +1,6 @@
 ![Social Video for Concat](assets/cover.png)
 
-[Español](README.es.md) · [Install](#install) · [Examples](#try-it) · [Credits](#credits) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+[Español](README.es.md) · [Videos](#videos-by-made-by-ian) · [Install](#install) · [Examples](#try-it) · [Credits](#credits) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
 # Social Video for Concat
 
@@ -10,16 +10,27 @@ Turn a script, raw footage or a rough cut into a short vertical video with an ed
 
 ## Videos by Made by Ian
 
-| Showreel · English · 34.5 s | A contratiempo · Spanish · 20.7 s |
-| :---: | :---: |
-| https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
+| Osmo × H2S · 39.2 s | Felices fiestas · 9 s | Bloom Azul · 10 s |
+| :---: | :---: | :---: |
+| https://github.com/user-attachments/assets/f387dda4-6874-4f75-9c1b-71138e1c875a | https://github.com/user-attachments/assets/429f6a75-d6a2-4bfa-9a30-2b0ac8498b18 | https://github.com/user-attachments/assets/c3462d1b-cc84-4545-b152-efb48bd6f0dd |
+| Two 3D-printed camera mounts, with close-ups and kinetic captions in Spanish. | A ribbon weaves through the lettering and folds into a holiday bow. | A blue flower scatters into particles before the IAN logo appears. |
+
+| Cinetic Studio · 12.8 s | Showreel · 34.5 s | A contratiempo · 20.7 s |
+| :---: | :---: | :---: |
+| https://github.com/user-attachments/assets/30eb7e98-1606-4c99-a16e-f088f6a5ffc0 | https://github.com/user-attachments/assets/fd87c505-1a0b-455d-bc79-b9ef107f97f2 | https://github.com/user-attachments/assets/5037d5fb-6cd1-4151-9426-33ab693e6f4a |
+| Wipes, particles and shifts in focus. Silent motion study. | Cuts and titles timed to the music. In English. | Spanish narration with captions timed to the speaker’s delivery. |
 
 <details>
-<summary>View original covers</summary>
+<summary>View stills and covers</summary>
 
 <p>
-  <img src="assets/showreel.png" width="228" alt="Social Video for Concat — Showreel">
-  <img src="assets/a-contratiempo.png" width="228" alt="A contratiempo — Este vídeo lo editó una IA">
+  <img src="assets/osmo-h2s.jpg" width="30%" alt="Two Osmo camera mounts side by side">
+  <img src="assets/felices-fiestas.jpg" width="30%" alt="A rainbow bow framed by the words Felices fiestas">
+  <img src="assets/bloom-azul.jpg" width="30%" alt="Blue flower against ripples of cream">
+  <br>
+  <img src="assets/cinetic-studio.jpg" width="30%" alt="Yellow flower against a blue spiral">
+  <img src="assets/showreel.png" width="30%" alt="Social Video for Concat — Showreel">
+  <img src="assets/a-contratiempo.png" width="30%" alt="A contratiempo — Este vídeo lo editó una IA">
 </p>
 
 </details>
