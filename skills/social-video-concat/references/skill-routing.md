@@ -33,6 +33,8 @@ Check the current project stack, available skills and working tools separately. 
 | Develop an original mark for the piece | [`logo-design`](https://github.com/kaankiziltug/logo-design-skill) when logo or identity design is requested | Respect existing approved artwork. For a logo reveal, use the approved mark and route to motion unless redesign is within scope. |
 | Plan entrances, exits or multiple elements in motion | [`choreograph`](https://github.com/emilkowalski/skills) for a sequence, [`animate`](https://github.com/emilkowalski/skills) for implementing web animation, [`transitions-dev`](https://github.com/Jakubantalik/transitions.dev) for a suitable CSS recipe | Decide what leads, what follows and what holds. For native Concat layers, translate positions, times and easing into keyframes. Use the web implementation skill when the insert is HTML. |
 | Transform artwork, animate a reveal or build a custom transition | [Cinetic Studio motion and VFX](#when-to-involve-cinetic-studio) for compositing from the actual logo, type, footage or masks | Plan the key transformation before rendering. Test the join in context and leave unaffected layers editable. |
+| Time a headline to speech, bend lettering or open a word onto footage | [Cinetic Studio 3.1](#when-the-lettering-carries-the-story) | Rehearse the phrase or follow the source shot through a letter. Keep regular captions native. |
+| Build a procedural shot, track a label or animate depth | [Bloodshot](#when-to-involve-bloodshot) | Check motion, occlusion and camera movement on a short proof. Return only the finished insert to the cut. |
 | Build a JavaScript insert | The existing stack and the narrow GSAP skill that fits, such as [`gsap-core`](https://github.com/greensock/gsap-skills) or [`gsap-timeline`](https://github.com/greensock/gsap-skills) | Add GSAP only when it suits the piece or the existing project. For frame rendering, drive animation from the target frame or time. Confirm duration and the first and last intended frames in the actual renderer. |
 | Design a brand-driven motion sequence | [`motionmaxxing`](https://github.com/Tejashmakwana/motionmaxxing) for motion direction when the piece benefits from it | Use its visual development and motion principles for the requested sequence. Let the project brief determine the tool and how much of the film it affects. |
 | Illustrate a system, object or mechanism | [`anatomy`](https://github.com/wheresryan22/anatomy) for a technical isometric SVG, [`colorfigures`](https://april-zhu.com/colorfigures) for an illustrated object, [`3dviz-pro-max`](https://github.com/viettranx/3dviz-pro-max) for a spatial scene | Use the attributes that improve the explanation. Set the view and expose only the motions the viewer needs to see at the time the narration refers to them. |
@@ -81,6 +83,18 @@ Choose [`cinetic-studio`](https://github.com/Leonxlnx/cinetic/tree/main/skills/c
 
 Keep ordinary cuts, keyframes, halo titles and both caption modes in Concat. A request for “more energy” alone leaves the technique open. Prefer GSAP for a sequence of text entrances or a straightforward SVG morph in an existing web animation. Use Motionmaxxing for brand direction and Video Shotcraft for capture-led demos. Keep the current Remotion or HyperFrames composition when it works. Studio can supply one effect or guide its implementation there.
 
+### When the lettering carries the story
+
+With [Studio 3.1](https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0) or later, consult its `references/motion-design.md` for direction and `references/graphic-tools.md` for implementation. Check the installed tools first. Check word spacing on a proof with the actual font. If letters shift or disappear after a space, switch to editable text layers or the existing renderer.
+
+| Request | Choose and verify |
+| --- | --- |
+| “Que se vea el vídeo dentro de la palabra y se abra a pantalla completa.” | Use `footage.clip` and `footage.fill` with one continuous source timeline. Check the moving subject on both sides of the reveal for a jump or repeated frame. For printed texture try `fx.Halftone` away from the letter edges. |
+| “Que cambie solo el verbo” or “Que el título siga la cinta.” | Keep shared words anchored with `graphic.Rewrite` or bind the lettering to a path. Try `Ribbon.prepare` and `Bend` when the stroke itself becomes a timeline. Check accents, spacing and the moving baseline at the extremes. |
+| “Quiero que este titular entre justo con mi voz.” | Rehearse a featured line with the actual recording and font in `assets/phrasing.html`. Drag groups on the waveform and compare two timings by ear. This is manual rehearsal. Keep speech alignment, the chosen caption mode and editable subtitles in Concat. Avoid a duplicate line. |
+
+For a motion reference, step through `assets/studies.html` offline. For a difficult read, inspect the rendered shot with `study.py --region` around the lettering and watch at normal speed. Use the decoded AAC peak check in `stage.finish` only when Studio delivers the final mix. Leave approved Concat audio alone.
+
 ### Build a motion insert
 
 Read the available Studio skill and its `references/effects.md`. For moving type and intersections, also use its `references/type-and-vfx.md`. These examples describe the choice and the acceptance check for each shot.
@@ -108,6 +122,22 @@ For a missing accent or score, check the project's material first. Studio's `sou
 | “Can we read this title before it becomes the product?” | Rehearse timed copy with `review.py --plan`. Use the type and VFX guide for the common shape and compare two short proofs with `study.py --pair`. | Inspect the last readable letter and first clear product frame. Keep the title editable when possible and use the project's renderer for any insert. |
 
 If Studio is unavailable for review, compare short exports manually at the same timecodes and report what you could verify. Use Studio's local `references/tools.md` for command syntax. Check the dependencies of the selected tool first. Choose trusted local media and a fresh work directory per run. Some tools refresh existing reports. Keep private previews, local paths and source excerpts out of public deliverables.
+
+## When to involve Bloodshot
+
+[Bloodshot](https://github.com/anomalyco/bloodshot) by [Anomaly](https://github.com/anomalyco) is a film studio for scenes defined in code. The optional [`bloodshot` agent skill](https://github.com/anomalyco/bloodshot/tree/dev/skills/bloodshot) guides the work. Check [the CLI and renderer independently](setup.md#check-bloodshot-components). Use the existing renderer when it already handles the shot well.
+
+| Request | Route and acceptance check |
+| --- | --- |
+| “Make the clock hands unwind into a wave, then draw my logo.” | Choose Bloodshot when the curves must follow a precise path on specific frames. Derive the last pose from the approved artwork. Check the transition and the final silhouette at phone size. For particles moving between two masks, prefer [Cinetic Studio](#when-to-involve-cinetic-studio). |
+| “Turn this talking shot into a 2.5D illustration.” | Use approved artwork or plan character drawing and facial animation separately. Bloodshot can composite the animated subject, matte and background at different depths. Tracking or lip animation may need another tool or manual keys. Check blinks, mouth closures and occlusions against the original voice. Never promise an automatic conversion. |
+| “Keep a label attached as my hand passes in front.” | Test the track on both sides of the obstruction. Correct drift with keys or split the track. Use a foreground matte to hide the label during contact. A static callout can stay in Concat. |
+| “Orbit the product in 3D.” | Confirm the model, materials and rendering support. Check a representative view for scale, reflections and silhouette. If only a still is available, offer a layered push-in and describe its limits. |
+
+1. Read the installed skill if available. Use trusted [editing documentation](https://github.com/anomalyco/bloodshot/blob/dev/docs/editing.md) and the installed command help for supported operations. For an existing JSON project, validate it and check one still and a short range. For a custom Blood film, follow the [build guide](https://github.com/anomalyco/bloodshot/blob/dev/docs/setup.md). Keep new work in a separate directory.
+2. Match the timeline frame rate, aspect ratio and duration. Test the hardest motion at playback speed. If the required render is unavailable, use Concat layers, masks and keyframes or another approved renderer. Do not install components silently.
+3. Follow the [insert hand-off](motion.md#render-outside-the-editor-when-helpful). Keep the source scene, assets and masks. Import the rendered shot, retain one dialogue track and leave captions editable. Check the first and last frames, transparency, colour and sync in the actual export.
+4. For a review request, use the installed `bloodshot qa` options on a decoded frame sequence at its real frame rate and on decoded WAV audio where supported. Inspect flagged spans, revise and recheck. Report coverage and warnings. Automated checks supplement playback and do not certify safety. For review alone, leave the cut untouched.
 
 ## Worked examples
 

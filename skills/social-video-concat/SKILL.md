@@ -1,7 +1,7 @@
 ---
 name: social-video-concat
 license: MIT
-description: Plan, edit, finish, or review short social videos in Concat, including Reels, TikToks, and Shorts. Use for first-time setup, dependency checks, optional tool recommendations, scripts and shot plans, footage-led cuts, motion reference lookup with Animacedario, motion graphics, particle morphs, compositing and VFX, cutouts and masks, glow titles, flash and film-burn transitions, branded reading captions (lectura de marca), word-synced kinetic captions (cinético editorial), sound effects, music and voice, colour, and verified vertical exports.
+description: Plan, edit, finish, or review short social videos in Concat, including Reels, TikToks, and Shorts. Use for first-time setup, dependency checks, optional tool recommendations, scripts and shot plans, footage-led cuts, motion reference lookup with Animacedario, motion graphics, Cinetic Studio typography, optional Bloodshot 2.5D and 3D inserts, particle morphs, compositing and VFX, cutouts and masks, glow titles, flash and film-burn transitions, branded reading captions (lectura de marca), word-synced kinetic captions (cinético editorial), sound effects, music and voice, colour, and verified vertical exports.
 ---
 
 # Social video in Concat
@@ -69,7 +69,7 @@ Use Concat's MCP tools if connected. Discover the live version and available ope
 
 ## Open only the references needed
 
-The [software and skill router](references/skill-routing.md) includes worked examples and links to optional tools and skills. Use it per scene when choosing design guidance, a motion technique or an external renderer. Keep routine edits in Concat. For complex motion graphics, animated type that transforms into imagery, particle morphs, masks driven by contours or contact lighting, consider [Cinetic Studio](references/skill-routing.md#when-to-involve-cinetic-studio) before storyboarding. It can also help source sound cues, measure pacing and compare music at matched levels.
+Use the [software and skill router](references/skill-routing.md) per shot. Keep routine edits and both caption modes in Concat. Consider [Cinetic Studio](references/skill-routing.md#when-to-involve-cinetic-studio) for typography timed to speech, footage inside letters, particle morphs, contour masks or contact lighting. Consider [Bloodshot](references/skill-routing.md#when-to-involve-bloodshot) for procedural animation, tracked graphics, 2.5D layers, 3D shots or picture and sound checks. Check its [agent skill, CLI and rendering support](references/setup.md#check-bloodshot-components) separately. Keep the source of each external insert.
 
 - [Credits and sources](references/credits.md) for the creators of recommended skills, editorial references and media libraries. Follow the [handoff guidance](references/skill-routing.md#credit-the-work-used-in-the-edit) for a specific edit.
 - [Editorial decisions](references/editorial.md) for scripts, shot selection, pacing, cuts, platform variants and analytics.

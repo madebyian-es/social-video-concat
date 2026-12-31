@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.0
+
+- Choose [Cinetic Studio 3.1](https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0) for footage inside words, curved lettering and title timing against a recording. Keep captions editable in Concat.
+- Route procedural animation, tracked graphics, layered 2.5D shots, 3D scenes and export checks to [Bloodshot](https://github.com/anomalyco/bloodshot) when useful. Check its agent skill, CLI and renderer separately.
+- Find examples, fallbacks and original credits in both READMEs and the packaged references. No new required dependencies.
+
 ## v1.4.1
 
 - Find the creators and original links for the motion guide, optional skills, editing references, tools and media libraries in both READMEs and the [packaged credits](skills/social-video-concat/references/credits.md).

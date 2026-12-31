@@ -11,7 +11,8 @@ The [router](skill-routing.md) suggests these projects when a shot calls for the
 | Skill or collection | Creator or team | Use in a video |
 | --- | --- | --- |
 | [Animacedario](https://animacedario.com/) · [skill](https://animacedario.com/skill/) | [Máximo Gavete](https://github.com/omixam) · [GitHub](https://github.com/omixam/animacedario) | Motion vocabulary and interactive previews |
-| [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) | [Leon Lin · Leonxlnx](https://github.com/Leonxlnx) | Compositing, particles, light and timing checks |
+| [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) · [3.1](https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0) | [Leon Lin · Leonxlnx](https://github.com/Leonxlnx) | Voice-timed titles, footage inside type, particles, compositing and timing checks |
+| [Bloodshot](https://github.com/anomalyco/bloodshot) · [agent skill](https://github.com/anomalyco/bloodshot/tree/dev/skills/bloodshot) · [CLI](https://github.com/anomalyco/bloodshot#install) | [Anomaly](https://github.com/anomalyco) | Procedural motion, 2.5D compositing, tracking, 3D rendering and picture and sound checks |
 | [Motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | [Tejashmakwana](https://github.com/Tejashmakwana) | Motion direction for a brand |
 | [`choreograph` and `animate`](https://github.com/emilkowalski/skills) | [Emil Kowalski](https://github.com/emilkowalski) | Sequencing and web animation |
 | [`transitions-dev`](https://github.com/Jakubantalik/transitions.dev) | [Jakub Antalik](https://github.com/Jakubantalik) | CSS transitions |

@@ -105,7 +105,14 @@ For a new video, the agent asks the unanswered questions in one message. Reply i
 
 The **router** selects available tools for each scene. An interview can stay in Concat. A motion poster might pair [GSAP](https://github.com/greensock/gsap-skills) with [HyperFrames](https://github.com/heygen-com/hyperframes). A walkthrough with a synchronised counter could use [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) and [Remotion](https://github.com/remotion-dev/skills). These skills are optional. [Explore examples, fallbacks and skill links](skills/social-video-concat/references/skill-routing.md)
 
-To turn a logo into particles that reassemble as a waveform, the agent can use [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio). Install it separately if you want its effects. Otherwise the agent can use your existing tools or suggest a simpler transition. [When to use Cinetic and how to check the result](skills/social-video-concat/references/skill-routing.md#when-to-involve-cinetic-studio)
+### When to use Cinetic Studio or Bloodshot
+
+- **[Cinetic Studio 3.1](https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0)** helps compose shots with type and footage. Time a headline to speech, follow a curve or open a word onto the same moving shot at full screen. Particle and lighting effects remain available. [Leon Lin’s skill](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) · [Selection and examples](skills/social-video-concat/references/skill-routing.md#when-the-lettering-carries-the-story)
+- **[Bloodshot](https://github.com/anomalyco/bloodshot)** is Anomaly’s code-based film studio. The agent can use it to turn clock hands into a waveform, composite an illustrated character against 2.5D layers at different depths or check flashes and audio. [Shot selection and review](skills/social-video-concat/references/skill-routing.md#when-to-involve-bloodshot)
+
+**The Bloodshot skill and CLI are separate installations.** The [agent skill](https://github.com/anomalyco/bloodshot/tree/dev/skills/bloodshot) provides instructions. The [command-line interface (CLI)](https://github.com/anomalyco/bloodshot#install) runs commands locally. Some shots also need the [engine and build tools](https://github.com/anomalyco/bloodshot/blob/dev/docs/setup.md). The agent checks each part and tests a short section before rendering the full shot.
+
+Cinetic Studio and Bloodshot are optional and distributed separately. Keep the edit, dialogue and captions in Concat. Retain the source project to change the animation inside a rendered insert.
 
 ### Find a movement by describing it
 
@@ -139,7 +146,7 @@ Add `--global` for a user-wide install. Back up any local customisations before 
 
 ### Install from ZIP
 
-Download [the v1.4.1 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.4.1/social-video-concat-v1.4.1.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
+Download [the v1.5.0 ZIP](https://github.com/madebyian-es/social-video-concat/releases/download/v1.5.0/social-video-concat-v1.5.0.zip) and extract it. Copy the `social-video-concat` folder containing `SKILL.md` into one location below. From a full source checkout, copy only `skills/social-video-concat/`. The demo videos and covers belong to the GitHub project page.
 
 | Agent | Project directory | User directory |
 | --- | --- | --- |
@@ -152,7 +159,7 @@ The CLI and ZIP install only the skill. On first use, the agent checks what it c
 
 - **Essential** covers Concat and its MCP connection for editing, with FFmpeg and FFprobe for optional export checks.
 - **Creative** suggests Animacedario for motion lookup and animation options with GSAP, Remotion, HyperFrames and Motionmaxxing.
-- **Advanced** adds Cinetic Studio, Video Shotcraft and design or VFX tools suited to the shot.
+- **Advanced** suggests Cinetic Studio 3.1, Bloodshot, Video Shotcraft or design tools to suit the shot. Pick only what you need.
 - **Keep my current setup** continues without installing anything.
 
 Before installation, the agent explains what is missing, what it enables and where it would be installed. You choose what to approve. For a specific effect, the agent can suggest an add-on and offer an alternative using your current tools. [Setup guide](skills/social-video-concat/references/setup.md)
@@ -172,6 +179,9 @@ In Codex, invoke `$social-video-concat`. In Claude Code, start with `/social-vid
 | Plan a shoot | Turn this script into a 20-second Reel. Show the opening image, match each line to a shot and flag missing footage. |
 | Edit a rough cut | Cut this down to 30 seconds. Keep the voice continuous, put the title behind the speaker and use one shutter sound on the freeze frame. Save a separate project and export a vertical MP4. |
 | Animate a logo | Break the logo into particles and form a waveform on the first drum hit. Keep the captions editable and the frame vertical at 9:16. |
+| Animate a headline | Open the word “SEA” onto the waves and continue the same shot full screen. Keep captions editable. |
+| Composite a 2.5D shot | Use Bloodshot to place my illustration, the window and the city at three depths. Keep my voice. Test one second first and save the layers. |
+| Check setup | Check the Bloodshot skill, the CLI and readiness for this shot separately. Do not install anything. |
 | Caption a passage | Use branded reading captions for the interview. Switch to editorial kinetic captions on the three reasons. Keep “the first” together. |
 | Review an export | Check the first two seconds, caption timing and audio transitions. Give me timecoded fixes. |
 
@@ -212,7 +222,8 @@ The [router](skills/social-video-concat/references/skill-routing.md) suggests th
 | Skill or collection | Creator or team | Use in a video |
 | --- | --- | --- |
 | [Animacedario](https://animacedario.com/) · [skill](https://animacedario.com/skill/) | [Máximo Gavete](https://github.com/omixam) · [GitHub](https://github.com/omixam/animacedario) | Motion vocabulary and interactive previews |
-| [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) | [Leon Lin · Leonxlnx](https://github.com/Leonxlnx) | Compositing, particles, light and timing checks |
+| [Cinetic Studio](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio) · [3.1](https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0) | [Leon Lin · Leonxlnx](https://github.com/Leonxlnx) | Voice-timed titles, footage inside type, particles, compositing and timing checks |
+| [Bloodshot](https://github.com/anomalyco/bloodshot) · [agent skill](https://github.com/anomalyco/bloodshot/tree/dev/skills/bloodshot) · [CLI](https://github.com/anomalyco/bloodshot#install) | [Anomaly](https://github.com/anomalyco) | Procedural motion, 2.5D compositing, tracking, 3D rendering and picture and sound checks |
 | [Motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | [Tejashmakwana](https://github.com/Tejashmakwana) | Motion direction for a brand |
 | [`choreograph` and `animate`](https://github.com/emilkowalski/skills) | [Emil Kowalski](https://github.com/emilkowalski) | Sequencing and web animation |
 | [`transitions-dev`](https://github.com/Jakubantalik/transitions.dev) | [Jakub Antalik](https://github.com/Jakubantalik) | CSS transitions |
